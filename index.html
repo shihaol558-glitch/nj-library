@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; frame-src 'self' blob:; worker-src 'self'; font-src 'self' data: blob:; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>犀牛教育南京产品资料库</title>
+<link rel="icon" type="image/svg+xml" href="rhino.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="馆藏.js"></script>
+<script defer src="icons.js"></script>
+<script defer src="files.js"></script>
+<script defer src="catalog.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top">
+ <div class="logo"><img src="rhino.svg" alt=""><strong>犀牛教育<span>南京产品资料库</span></strong></div>
+ <nav id="navigation" aria-label="资料模块"></nav>
+ <div class="tools">
+  <div class="finder" id="finder"><span data-svg="search"></span><input id="search" autocomplete="off" spellcheck="false" type="search" aria-label="搜索资料" placeholder="搜索课程、阶段或考点"><button id="clear" aria-label="清空搜索" hidden data-svg="close"></button><kbd id="shortcut">⌘ K</kbd></div>
+  <button data-act="help" data-svg="help" class="help-btn" title="使用帮助" aria-label="使用帮助"></button>
+ </div>
+</header>
+<main id="library" hidden>
+ <aside id="sidebar" aria-label="资料导航"><div id="subjects"></div><div id="tree" aria-label="课程目录"></div>
+ <footer><button id="source" data-act="source"></button><p>由 <b>Rishao</b> 和 GPT-6.3 Astra Ultra 制作</p></footer></aside>
+ <button id="shade" data-act="hide" aria-label="收起课程目录"></button>
+ <section class="results" aria-label="资料列表"><div id="list-head"></div><div id="list"></div></section>
+ <section id="detail" tabindex="-1" aria-label="资料详情"></section>
+</main>
+<section id="welcome" hidden></section>
+<dialog id="modal" aria-labelledby="modal-title"></dialog>
+<input type="file" id="folder" webkitdirectory multiple hidden aria-label="选择本机资料文件夹">
+<div id="toast" role="status" hidden></div>
+<noscript>请打开浏览器的 JavaScript 功能来查看资料库。</noscript>
+</body></html>
